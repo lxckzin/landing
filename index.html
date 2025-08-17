@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TSW - Tech Secure Wheel</title>
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body id="top">
+  <div class="bg-home">
+    <header>
+      <nav class="header-content container">
+        <div class="header-logo" data-aos="fade-down">
+          <img 
+            class="logo-img"
+            src="assets/fundo.png" 
+            alt="Logo TSW"
+            data-aos="flip-up"
+            data-aos-delay="300"
+            data-aos-duration="3000"
+          />
+        </div>
+
+        <div class="nav-right" data-aos="fade-down">
+          <div class="nav-buttons">
+            <a href="#about" class="header-button">Sobre</a>
+            <a href="#services" class="header-button">Serviços</a>
+            <a href="#dados" class="header-button">Dados</a>
+            <a href="#top" class="header-button">Início</a>
+          </div>
+          <button id="toggle-theme" class="toggle-switch">
+            <i class="fas fa-sun"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+  </div>
+
+  <main class="hero container" data-aos="fade-up" data-aos-delay="400">
+    <div class="hero-content">
+      <div class="hero-texto">
+        <h1>MELHORE A GESTÃO DE FROTAS DA SUA TRANSPORTADORA!</h1>
+        <div class="hero-texto-inicial">
+          <p>
+            Sabemos o quanto é desafiador manter o controle dos pneus em uma frota de transporte.
+            Roubos, trocas indevidas e a falta de rastreabilidade geram prejuízos e muita dor de cabeça.
+            Pensando nisso, desenvolvemos o <strong>Tech Secure Wheel (TSW)</strong>, um sistema simples e eficiente que utiliza tecnologia RFID para identificar cada pneu de forma única.
+            Com ele, sua empresa ganha mais segurança, organização e transparência. Escolher o TSW é investir em controle inteligente, reduzir perdas e facilitar a rotina da sua gestão.
+          </p>
+        </div>            
+      </div>
+      <div class="hero-imagem">
+        <img src="assets/problema.png" alt="Ilustração do problema" />
+      </div>
+    </div>
+  </main>
+      
+  <section class="about" id="dados">
+    <div class="container">
+      <div class="hero-box box-light">
+        <div class="hero-box-header">
+          <i class="fas fa-chart-bar icon-light"></i>
+          <h2>Dados do Problema</h2>
+        </div>
+        <p>
+          A seguir, apresentamos um gráfico com dados estimados sobre os roubos de pneus no setor de transporte. Esses números evidenciam o impacto financeiro e a urgência de soluções eficazes como o TSW para reduzir prejuízos e trazer mais controle às operações.
+        </p>
+        <div class="grafico-container" style="max-width: 800px; margin: 40px auto;">
+          <canvas id="graficoRoubos"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section" id="video">
+    <div class="container">
+      <div class="hero-box">
+        <div class="hero-box-header">
+          <i class="fas fa-play-circle icon-hero"></i>
+          <h2>Demonstração do Sistema</h2>
+        </div>
+        <div class="video-wrapper" data-aos="zoom-in" data-aos-delay="200">
+          <video controls width="100%">
+            <source src="assets/video.mp4" type="video/mp4" />
+            Seu navegador não suporta vídeo HTML5.
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-content">
+      <div data-aos="zoom-in" data-aos-delay="100">
+        <img src="assets/prototipo.jpg" alt="Protótipo do sistema TSW" class="sobre-img" />
+      </div>
+  
+      <div class="about-description" data-aos="zoom-out-left" data-aos-delay="250">
+        <div class="hero-box">
+          <div class="hero-box-header">
+            <i class="fas fa-info-circle icon-hero"></i>
+            <h2>Sobre</h2>
+          </div>
+          <p>
+            As empresas de transporte enfrentam grandes desafios quando se trata da segurança e controle dos pneus dos caminhões. Os prejuízos causados por roubos ou trocas indevidas são altos e afetam diretamente o desempenho das operações. Para resolver esse problema, criamos o <strong>Tech Secure Wheel (TSW)</strong>, um sistema que utiliza a tecnologia RFID para identificar e organizar cada pneu de forma única. Nosso objetivo é oferecer mais controle, reduzir perdas e facilitar a gestão de frotas de forma inteligente, moderna e acessível.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="hero-box box-light" data-aos="fade-up">
+      <div class="hero-box-header">
+        <i class="fas fa-tools icon-light"></i>
+        <h2>Serviços</h2>
+      </div>
+      <p>
+        O <strong>Tech Secure Wheel</strong> é um sistema inteligente de controle e gestão de pneus, desenvolvido especialmente para frotas e empresas de transporte. Utilizando a tecnologia RFID, o TSW oferece soluções eficazes para aumentar a segurança, reduzir perdas e otimizar o controle logístico.
+      </p>
+    </div>
+    <div class="haircuts">
+      <div class="flip-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="assets/rfid.png" alt="Controle de Acesso">
+            <strong>Controle de Acesso por RFID</strong>
+          </div>
+          <div class="flip-card-back">
+            <p>Identifique e autorize automaticamente a entrada e saída de pneus e veículos com etiquetas RFID únicas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card" data-aos="fade-up" data-aos-delay="250">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="assets/acesso.png" alt="Cadastro de Veículos">
+            <strong>Cadastro de Veículos e Pneus</strong>
+          </div>
+          <div class="flip-card-back">
+            <p>Cadastre e associe pneus aos veículos de forma segura, prevenindo trocas indevidas e desvios.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="assets/relatorio.png" alt="Relatórios de Entrada e Saída">
+            <strong>Relatórios de Entrada e Saída</strong>
+          </div>
+          <div class="flip-card-back">
+            <p>Visualize relatórios detalhados sobre movimentações de pneus e veículos, com histórico e horários.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2025 TSW. Todos os direitos reservados.</p>
+  </footer>
+  
+  <a 
+    href="https://wa.me/5515991100391?text=Ol%C3%A1%20quero%20saber%20mais%20sobre%20o%20projeto%20TSW"
+    class="btn-whatsapp"
+    target="_blank"
+    data-aos="zoom-in-up" data-aos-delay="400"
+  >
+    <img src="assets/whatssapp.svg" alt="Botão WhatsApp" />
+    <span class="tooltip-text">Contato</span>
+  </a>
+
+  <a href="#top" class="btn-top" title="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+  
+  <script src="script.js"></script>
+</body>
+</html>
